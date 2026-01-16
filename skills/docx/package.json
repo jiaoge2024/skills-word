@@ -1,0 +1,15 @@
+{
+  "name": "docx-examples",
+  "version": "1.0.0",
+  "description": "DOCX 文件生成示例",
+  "main": "编程大模型对比.js",
+  "scripts": {
+    "start": "node 编程大模型对比.js"
+  },
+  "keywords": ["docx", "document"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}
